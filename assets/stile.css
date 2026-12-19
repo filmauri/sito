@@ -1,25 +1,18 @@
 /* filippomauri.it — il muro
-   Carattere: Courier Prime (OFL), in attesa del carattere Olivetti.
-   Per cambiare carattere basta sostituire i due file in assets/font
-   e il nome in --macchina. */
+   Carattere: zai Olivetti Lettera 22 Typewriter di Tomasz Skowroński,
+   gratuito per uso personale (licenza in assets/font). */
 
 @font-face {
-  font-family: "Courier Prime";
-  src: url("font/courier-prime-latin-400-normal.woff2") format("woff2");
+  font-family: "Olivetti Lettera 22";
+  src: url("font/olivetti-lettera-22.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
-}
-@font-face {
-  font-family: "Courier Prime";
-  src: url("font/courier-prime-latin-700-normal.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
+  size-adjust: 118%;
 }
 
 :root {
-  --macchina: "Courier Prime", "Courier New", Courier, monospace;
+  --macchina: "Olivetti Lettera 22", "Courier New", Courier, monospace;
   --muro: #ebe7e3;
   --rosso: #b0302a;
   --rosso-scuro: #8c241c;
