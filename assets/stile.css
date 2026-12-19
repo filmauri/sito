@@ -220,7 +220,7 @@ section[id] { scroll-margin-top: 24px; }
 }
 .cv-blocco { margin-bottom: 30px; }
 .cv-blocco:last-child { margin-bottom: 0; }
-.cv-blocco p { margin: 0; }
+.cv-blocco p { margin: 0; -webkit-hyphens: manual; hyphens: manual; }
 .voce {
   display: grid;
   grid-template-columns: 10ch 1fr;
