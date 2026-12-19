@@ -116,14 +116,14 @@ section[id] { scroll-margin-top: 24px; }
   flex-direction: column;
   align-items: flex-start;
 }
-.indice a, .collegamenti a { display: inline-block; padding: 6px 0; }
+.indice a, .collegamenti a { display: inline-block; padding-top: 6px; padding-bottom: 6px; }
 .collegamenti {
   margin-top: 26px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
 }
-.collegamenti a { padding: 12px 0; }
+.collegamenti a { padding-top: 12px; padding-bottom: 12px; }
 
 /* ---------- nastro di carta ---------- */
 
@@ -267,7 +267,7 @@ section[id] { scroll-margin-top: 24px; }
   padding: 60px 6% 140px clamp(24px, 52%, 760px);
 }
 .piede .didascalia { width: 330px; font-size: 15px; line-height: 1.3; }
-.piede a { display: inline-block; padding: 10px 0; }
+.piede a { display: inline-block; padding-top: 10px; padding-bottom: 10px; }
 
 /* ---------- telefono ---------- */
 
