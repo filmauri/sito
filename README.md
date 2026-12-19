@@ -15,8 +15,6 @@ Il sito personale di Filippo Mauri: una pagina sola, statica e senza cookie.
 
 ## Da completare
 
-- Link Satispay: in `index.html`, cerca `LINK IN ARRIVO` e segui il commento sopra.
-- IBAN: in `index.html`, cerca `in arrivo` nella riga dell'IBAN.
 - Indirizzo email: `contatti@filippomauri.it` funziona solo dopo aver comprato il dominio e attivato la posta.
 
 ## Dominio
@@ -30,7 +28,7 @@ Quando il dominio è comprato:
 
 ## Script
 
-`assets/copia.js` aggiunge i tasti "copia" accanto a IBAN e causale. È facoltativo: senza, il sito funziona uguale. Il tasto dell'IBAN compare da solo quando al posto di "in arrivo" c'è l'IBAN vero.
+`assets/copia.js` aggiunge i tasti "copia" accanto a IBAN e causale. È facoltativo: senza, il sito funziona uguale. 
 
 ## QR
 
