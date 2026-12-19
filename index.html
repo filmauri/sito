@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="it">
 <head>
   <meta charset="utf-8">
@@ -6,6 +6,7 @@
   <title>Filippo Mauri: un romanzo su Edoardo Amaldi</title>
   <meta name="description" content="Filippo Mauri studia fisica a Milano e sta scrivendo un romanzo sulla vita di Edoardo Amaldi. Qui trovi il libro, la newsletter pendolare e come sostenere la ricerca.">
   <meta name="theme-color" content="#ebe7e3">
+  <meta name="color-scheme" content="light">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
   <meta property="og:site_name" content="Filippo Mauri">
@@ -21,12 +22,13 @@
   <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/font/courier-prime-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/stile.css?v=20261219c">
-  <script src="assets/copia.js?v=20261219c" defer></script>
+  <link rel="stylesheet" href="assets/stile.css?v=20261219d">
+  <script src="assets/copia.js?v=20261219d" defer></script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "Person", "name": "Filippo Mauri",
    "url": "https://filmauri.github.io/sito/", "image": "https://filmauri.github.io/sito/assets/fototessera.jpg",
    "description": "Studia fisica a Milano e sta scrivendo un romanzo sulla vita di Edoardo Amaldi.",
+   "alumniOf": {"@type": "CollegeOrUniversity", "name": "Università degli Studi di Milano"},
    "sameAs": ["https://maurifilippo.substack.com", "https://open.spotify.com/show/3A5UoSeI926OLVewWjsu9z"]}
   </script>
 </head>
@@ -38,7 +40,10 @@
   <header class="parete parete--apertura" id="inizio">
     <figure class="fototessera">
       <span class="nastro" aria-hidden="true"></span>
-      <img src="assets/fototessera.jpg" width="720" height="960" alt="Fototessera di Filippo Mauri: occhiali, barba, giacca blu e cravatta, davanti a un muro">
+      <picture>
+        <source type="image/webp" srcset="assets/fototessera-300.webp 300w, assets/fototessera-540.webp 540w, assets/fototessera.webp 720w" sizes="(max-width: 720px) 138px, 268px">
+        <img src="assets/fototessera.jpg" width="720" height="960" fetchpriority="high" alt="Fototessera di Filippo Mauri: occhiali, barba, giacca blu e cravatta, davanti a un muro">
+      </picture>
     </figure>
     <div class="didascalia didascalia--apertura">
       <h1 class="nome"><span>Filippo</span> <span class="r2">Mauri</span></h1>
@@ -58,9 +63,9 @@
       <article class="foglio">
         <span class="nastro nastro--sinistra" aria-hidden="true"></span>
         <span class="nastro nastro--destra" aria-hidden="true"></span>
-        <h2 id="titolo-libro">EDOARDO AMALDI, <span class="intero">1908-1989</span></h2>
+        <h2 id="titolo-libro">EDOARDO AMALDI, <span class="intero">1908–1989</span></h2>
         <p>Nel 1938 Enrico Fermi lascia l'Italia. Edoardo Amaldi, uno dei ragazzi di via Panisperna, resta.</p>
-        <p>Dopo la guerra ricostruisce la fisica italiana e lavora perché l'Europa faccia ricerca insieme: l'Istituto nazionale di fisica nucleare, il CERN, l'agenzia spaziale europea.</p>
+        <p>Dopo la guerra ricostruisce la fisica italiana e lavora perché l'Europa faccia ricerca insieme: l'Istituto nazionale di fisica nucleare, il CERN, l'ESRO, da cui nascerà l'agenzia spaziale europea.</p>
         <p>Sto scrivendo un romanzo che racconta le sue scelte, una dopo l'altra, a partire dalla famiglia e da sua moglie Ginestra.</p>
         <p class="firma">F. M.</p>
       </article>
@@ -78,12 +83,15 @@
     </section>
 
     <!-- pendolare: un biglietto del treno -->
-    <section id="pendolare" class="parete" aria-labelledby="titolo-pendolare">
+    <section id="pendolare" class="parete" aria-label="pendolare">
       <div class="biglietto">
         <span class="nastro" aria-hidden="true"></span>
-        <img class="adesivo" src="assets/pendolare-adesivo.jpg" width="360" height="360" alt="" aria-hidden="true">
+        <picture>
+          <source type="image/webp" srcset="assets/pendolare-adesivo.webp">
+          <img class="adesivo" src="assets/pendolare-adesivo.jpg" width="240" height="240" alt="" loading="lazy">
+        </picture>
         <div class="testata">
-          <h2 id="titolo-pendolare"><img src="assets/pendolare.png" width="560" height="112" alt="pendolare"></h2>
+          <h2 id="titolo-pendolare"><picture><source type="image/webp" srcset="assets/pendolare.webp"><img src="assets/pendolare.png" width="400" height="80" alt="pendolare" loading="lazy"></picture></h2>
           <span class="numero">N. 001</span>
         </div>
         <p>newsletter e podcast</p>
@@ -145,7 +153,7 @@
 
   <footer class="piede">
     <div class="didascalia">
-      <a href="mailto:contatti@filippomauri.it">contatti@filippomauri.it</a>
+      <!-- Quando la casella esiste: <a href="mailto:contatti@filippomauri.it">contatti@filippomauri.it</a> -->
       <p class="r3">questo sito</p>
       <p class="r1">non usa cookie</p>
       <a href="#inizio" class="r2 su">torna all'inizio</a>

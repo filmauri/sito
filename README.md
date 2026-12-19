@@ -15,7 +15,7 @@ Il sito personale di Filippo Mauri: una pagina sola, statica e senza cookie.
 
 ## Da completare
 
-- Indirizzo email: `contatti@filippomauri.it` funziona solo dopo aver comprato il dominio e attivato la posta.
+- Indirizzo email: `contatti@filippomauri.it` è commentato in `index.html` e `curriculum/index.html`. Quando la casella esiste, togli il commento (cerca `Quando la casella esiste`).
 
 ## Dominio
 

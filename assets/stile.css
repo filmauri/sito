@@ -104,7 +104,7 @@ section[id] { scroll-margin-top: 24px; }
 .didascalia p { margin: 0; }
 .didascalia .stacco { margin-top: 22px; }
 .didascalia--apertura { width: auto; }
-.didascalia--apertura h1 { margin: 0; font: inherit; letter-spacing: inherit; }
+.didascalia--apertura h1, .didascalia h1.semplice { margin: 0; font: inherit; letter-spacing: inherit; }
 .didascalia--apertura .nome {
   font-size: clamp(50px, 6.8vw, 100px);
   font-weight: 400;
@@ -157,6 +157,7 @@ section[id] { scroll-margin-top: 24px; }
   max-width: 70%;
   margin: 72px 0 0;
 }
+.fototessera picture { display: block; }
 .fototessera img {
   display: block;
   width: 100%;
@@ -229,6 +230,7 @@ section[id] { scroll-margin-top: 24px; }
 }
 .voce .quando { color: #6b665e; }
 .voce .cosa { font-weight: 700; }
+.cv-blocco p a { text-decoration: underline; text-underline-offset: 3px; }
 .didascalia--cv { margin-top: 40px; }
 
 /* ---------- pendolare: biglietto del treno ---------- */
@@ -307,7 +309,6 @@ section[id] { scroll-margin-top: 24px; }
   transform: rotate(-2deg);
 }
 a.timbro:hover { text-decoration: none; background: rgba(176, 48, 42, 0.06); }
-.timbro--attesa { border-style: dashed; border-color: #8a847a; color: #5f5a53; }
 .scontrino dl {
   display: grid;
   grid-template-columns: 13ch 1fr;
@@ -355,8 +356,24 @@ a.timbro:hover { text-decoration: none; background: rgba(176, 48, 42, 0.06); }
 /* ---------- telefono ---------- */
 
 @media (max-width: 720px) {
-  .parete, .parete--apertura { justify-content: flex-start; gap: 40px; }
-  .fototessera { width: 236px; margin-top: 20px; }
+  .parete { justify-content: flex-start; gap: 40px; }
+  /* le didascalie che su computer stanno a destra restano a destra */
+  .parete:not(.parete--inversa):not(.parete--apertura) > .didascalia { width: auto; max-width: 100%; margin-left: auto; }
+  .piede { justify-content: flex-end; }
+  /* apertura: nome sopra, foto piccola e menu affiancati */
+  .parete--apertura {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas: "nome nome" "foto menu";
+    align-items: center;
+    gap: 30px 26px;
+    padding-top: 48px;
+  }
+  .didascalia--apertura { display: contents; }
+  .didascalia--apertura .nome { grid-area: nome; font-size: clamp(52px, 16vw, 72px); }
+  .fototessera { grid-area: foto; width: 138px; max-width: none; margin: 16px 0 0; }
+  .fototessera .nastro { width: 70px; height: 30px; top: -16px; }
+  .indice { grid-area: menu; margin-top: 12px; }
   .didascalia { font-size: 17px; }
   .didascalia--libro, .didascalia--sostieni { margin-top: 0; }
   .foglio { padding: 44px 26px 34px; }
@@ -372,11 +389,15 @@ a.timbro:hover { text-decoration: none; background: rgba(176, 48, 42, 0.06); }
   .scontrino dl dd { margin-bottom: 8px; }
   .scontrino .iban .valore { font-size: 14px; letter-spacing: 0; }
   .piede { padding: 20px 6% 100px; }
+  .piede .didascalia { width: auto; }
   .piede .didascalia { width: 300px; }
 }
 
 @media print {
   body { background: #fff; }
-  .nastro, .salta { display: none; }
+  .nastro, .salta, .adesivo, .didascalia--cv { display: none; }
+  .parete--cv { display: block; padding: 0; }
+  .foglio--cv { width: auto; padding: 0; font-size: 11pt; }
+  .voce, .cv-blocco h2 { break-inside: avoid; }
   .foglio, .biglietto, .scontrino { transform: none; box-shadow: none; filter: none; }
 }
