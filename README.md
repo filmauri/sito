@@ -8,7 +8,7 @@ Il sito personale di Filippo Mauri: una pagina sola, statica e senza cookie.
 
 - `index.html`: tutto il contenuto. Ogni sezione è una "parete" con un oggetto attaccato (foto, foglio, biglietto, scontrino) e il testo rosso accanto.
 - `assets/stile.css`: colori, misure e il carattere. I colori sono in cima al file, in `:root`.
-- `assets/font/`: zai Olivetti Lettera 22 Typewriter di Tomasz Skowroński, ricavato da una Lettera 22. Gratuito per uso personale; per un uso commerciale l'autore chiede una donazione (vedi `olivetti-lettera-22-licenza.txt`).
+- `assets/font/`: Courier Prime (licenza OFL, vedi `OFL.txt`). Per passare al carattere Olivetti basta mettere qui i nuovi file e cambiare le due regole `@font-face` e `--macchina`.
 - `assets/fototessera.jpg`, `assets/muro.jpg`: la foto e la texture del muro.
 - `curriculum/index.html`: il curriculum, sullo stesso muro.
 - `404.html`: la pagina per gli indirizzi sbagliati.
