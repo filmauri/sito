@@ -310,6 +310,7 @@ a.timbro:hover { text-decoration: none; background: rgba(176, 48, 42, 0.06); }
   .scontrino .carta { padding: 36px 22px 40px; }
   .scontrino dl { grid-template-columns: 1fr; gap: 0; }
   .scontrino dl dd { margin-bottom: 8px; }
+  .scontrino .iban .valore { font-size: 14px; letter-spacing: 0; }
   .piede { padding: 20px 6% 100px; }
   .piede .didascalia { width: 300px; }
 }
