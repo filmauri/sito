@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Filippo Mauri</title>
+  <title>Filippo Mauri: un romanzo su Edoardo Amaldi</title>
   <meta name="description" content="Filippo Mauri studia fisica a Milano e sta scrivendo un romanzo sulla vita di Edoardo Amaldi. Qui trovi il libro, la newsletter pendolare e come sostenere la ricerca.">
   <meta name="theme-color" content="#ebe7e3">
   <meta property="og:type" content="website">
@@ -22,13 +22,20 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="assets/font/courier-prime-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/stile.css">
+  <script src="assets/copia.js" defer></script>
+  <script type="application/ld+json">
+  {"@context": "https://schema.org", "@type": "Person", "name": "Filippo Mauri",
+   "url": "https://filmauri.github.io/sito/", "image": "https://filmauri.github.io/sito/assets/fototessera.jpg",
+   "description": "Studia fisica a Milano e sta scrivendo un romanzo sulla vita di Edoardo Amaldi.",
+   "sameAs": ["https://maurifilippo.substack.com", "https://open.spotify.com/show/3A5UoSeI926OLVewWjsu9z"]}
+  </script>
 </head>
 <body>
-<a class="salta" href="#libro">Vai al libro</a>
+<a class="salta" href="#libro">Salta al contenuto</a>
 <div class="muro">
 
   <!-- apertura: la fototessera attaccata al muro -->
-  <header class="parete parete--apertura">
+  <header class="parete parete--apertura" id="inizio">
     <figure class="fototessera">
       <span class="nastro" aria-hidden="true"></span>
       <img src="assets/fototessera.jpg" width="720" height="960" alt="Fototessera di Filippo Mauri: occhiali, barba, giacca blu e cravatta, davanti a un muro">
@@ -54,7 +61,7 @@
       <article class="foglio">
         <span class="nastro nastro--sinistra" aria-hidden="true"></span>
         <span class="nastro nastro--destra" aria-hidden="true"></span>
-        <h2 id="titolo-libro">EDOARDO AMALDI, 1908-1989</h2>
+        <h2 id="titolo-libro">EDOARDO AMALDI, <span class="intero">1908-1989</span></h2>
         <p>Nel 1938 Enrico Fermi lascia l'Italia. Edoardo Amaldi, uno dei ragazzi di via Panisperna, resta.</p>
         <p>Dopo la guerra ricostruisce la fisica italiana e lavora perché l'Europa faccia ricerca insieme: l'Istituto nazionale di fisica nucleare, il CERN, l'agenzia spaziale europea.</p>
         <p>Sto scrivendo un romanzo che racconta le sue scelte, una dopo l'altra, a partire dalla famiglia e da sua moglie Ginestra. Resta vicino ai fatti: l'invenzione riguarda solo i dettagli di contorno.</p>
@@ -67,6 +74,9 @@
         <p class="r3">Edoardo Amaldi</p>
         <p class="stacco">la ricerca</p>
         <p class="r1">è in corso</p>
+        <div class="collegamenti">
+          <a href="#sostieni" class="r2">sostienila</a>
+        </div>
       </div>
     </section>
 
@@ -105,22 +115,24 @@
           <p class="tratteggio" aria-hidden="true">- - - - - - - - - - - - - - - - - - - -</p>
           <h3>SATISPAY</h3>
           <p class="nota">scegli tu l'importo</p>
-          <!-- DA INSERIRE: il link Satispay al posto di #satispay -->
-          <a class="timbro" href="#satispay">DONA CON SATISPAY</a>
+          <!-- DA INSERIRE: quando c'è il link Satispay, sostituisci lo <span> con
+               <a class="timbro" href="LINK-SATISPAY">DONA CON SATISPAY</a> -->
+          <span class="timbro timbro--attesa">LINK IN ARRIVO</span>
           <p class="tratteggio" aria-hidden="true">- - - - - - - - - - - - - - - - - - - -</p>
           <h3>BONIFICO</h3>
           <dl>
             <dt>intestatario</dt>
             <dd>FILIPPO MAURI</dd>
             <dt class="intera">IBAN</dt>
-            <!-- DA INSERIRE: l'IBAN -->
-            <dd class="intera iban">[IBAN DA INSERIRE]</dd>
+            <!-- DA INSERIRE: l'IBAN al posto di "in arrivo" (il tasto copia compare da solo) -->
+            <dd class="intera iban"><span class="valore" id="iban">in arrivo</span> <button type="button" class="copia" data-copia="iban" hidden>copia</button></dd>
             <dt>causale</dt>
-            <dd>SOSTEGNO LIBRO AMALDI</dd>
+            <dd><span class="valore" id="causale">SOSTEGNO LIBRO AMALDI</span> <button type="button" class="copia" data-copia="causale" hidden>copia</button></dd>
           </dl>
           <p class="tratteggio" aria-hidden="true">- - - - - - - - - - - - - - - - - - - -</p>
           <p class="piccolo">Il contributo va a me personalmente: non è deducibile dalle tasse.</p>
           <p class="grazie">GRAZIE</p>
+          <p class="avviso" role="status" aria-live="polite"></p>
         </div>
       </div>
       <div class="didascalia didascalia--sostieni">
@@ -141,6 +153,7 @@
       <a href="mailto:contatti@filippomauri.it">contatti@filippomauri.it</a>
       <p class="r3">questo sito</p>
       <p class="r1">non usa cookie</p>
+      <a href="#inizio" class="r2 su">torna all'inizio</a>
     </div>
   </footer>
 

@@ -2,7 +2,7 @@
 
 Online su https://filmauri.github.io/sito/ finché il dominio non è comprato.
 
-Il sito personale di Filippo Mauri: una pagina sola, statica, senza script e senza cookie.
+Il sito personale di Filippo Mauri: una pagina sola, statica e senza cookie.
 
 ## Com'è fatto
 
@@ -14,8 +14,8 @@ Il sito personale di Filippo Mauri: una pagina sola, statica, senza script e sen
 
 ## Da completare
 
-- Link Satispay: in `index.html`, cerca `#satispay`.
-- IBAN: in `index.html`, cerca `IBAN DA INSERIRE`.
+- Link Satispay: in `index.html`, cerca `LINK IN ARRIVO` e segui il commento sopra.
+- IBAN: in `index.html`, cerca `in arrivo` nella riga dell'IBAN.
 - Indirizzo email: `contatti@filippomauri.it` funziona solo dopo aver comprato il dominio e attivato la posta.
 
 ## Dominio
@@ -24,5 +24,13 @@ Quando il dominio è comprato:
 
 1. Aggiungi un file `CNAME` con dentro solo `filippomauri.it`.
 2. Nel pannello DNS del registrar crea quattro record A per `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; quattro record AAAA: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153; e un CNAME per `www` verso `filmauri.github.io`.
-3. In `index.html` sostituisci `https://filmauri.github.io/sito/` con `https://filippomauri.it/` (og:url, og:image, canonical) e in `404.html` togli `/sito` dai tre percorsi.
+3. In `index.html`, `robots.txt` e `sitemap.xml` sostituisci `https://filmauri.github.io/sito/` con `https://filippomauri.it/`; in `404.html` togli `/sito` dai tre percorsi.
 4. In Settings → Pages scrivi `filippomauri.it` come dominio e, quando il certificato è pronto, attiva "Enforce HTTPS".
+
+## Script
+
+`assets/copia.js` aggiunge i tasti "copia" accanto a IBAN e causale. È facoltativo: senza, il sito funziona uguale. Il tasto dell'IBAN compare da solo quando al posto di "in arrivo" c'è l'IBAN vero.
+
+## QR
+
+`supporta/` rimanda subito alla sezione Sostieni: il QR per l'incontro punta a `/supporta`.
