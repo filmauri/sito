@@ -33,3 +33,7 @@ Quando il dominio è comprato:
 ## QR
 
 `supporta/` rimanda subito alla sezione Sostieni: il QR per l'incontro punta a `/supporta`.
+
+## Cache
+
+GitHub Pages fa tenere ai browser una copia dei file per circa 10 minuti. Quando cambia `stile.css` o `copia.js`, aggiorna il numero dopo `?v=` nei link di `index.html`, `curriculum/index.html` e `404.html`, così i browser scaricano la versione nuova.
