@@ -106,10 +106,11 @@ section[id] { scroll-margin-top: 24px; }
 .didascalia--apertura { width: auto; }
 .didascalia--apertura h1 { margin: 0; font: inherit; letter-spacing: inherit; }
 .didascalia--apertura .nome {
-  font-size: clamp(46px, 6.2vw, 92px);
+  font-size: clamp(50px, 6.8vw, 100px);
   font-weight: 400;
   line-height: 0.98;
-  letter-spacing: 0.02em;
+  letter-spacing: 0;
+  text-transform: none;
 }
 .nome span { display: block; }
 .didascalia--libro { margin-top: 40px; }
