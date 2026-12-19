@@ -103,8 +103,15 @@ section[id] { scroll-margin-top: 24px; }
 }
 .didascalia p { margin: 0; }
 .didascalia .stacco { margin-top: 22px; }
-.didascalia--apertura { width: 330px; }
+.didascalia--apertura { width: auto; }
 .didascalia--apertura h1 { margin: 0; font: inherit; letter-spacing: inherit; }
+.didascalia--apertura .nome {
+  font-size: clamp(46px, 6.2vw, 92px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: 0.02em;
+}
+.nome span { display: block; }
 .didascalia--libro { margin-top: 40px; }
 .didascalia--sostieni { margin-top: 30px; }
 
@@ -113,7 +120,7 @@ section[id] { scroll-margin-top: 24px; }
 .r3 { padding-left: 3ch; }
 
 .indice {
-  margin-top: 26px;
+  margin-top: 30px;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -190,6 +197,38 @@ section[id] { scroll-margin-top: 24px; }
 .foglio p { margin: 0 0 16px; -webkit-hyphens: auto; hyphens: auto; }
 .foglio .intero { white-space: nowrap; }
 .foglio .firma { margin: 26px 0 0; text-align: right; }
+
+/* ---------- curriculum: foglio lungo ---------- */
+
+.parete--cv { padding-top: clamp(56px, 8vw, 120px); }
+.foglio--cv { width: 600px; transform: rotate(-0.6deg); }
+.foglio--cv h1 {
+  margin: 0 0 30px;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.foglio--cv h2 {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+.cv-blocco { margin-bottom: 30px; }
+.cv-blocco:last-child { margin-bottom: 0; }
+.cv-blocco p { margin: 0; }
+.voce {
+  display: grid;
+  grid-template-columns: 10ch 1fr;
+  gap: 0 14px;
+  margin-bottom: 14px;
+}
+.voce .quando { color: #6b665e; }
+.voce .cosa { font-weight: 700; }
+.didascalia--cv { margin-top: 40px; }
 
 /* ---------- pendolare: biglietto del treno ---------- */
 
@@ -306,6 +345,9 @@ a.timbro:hover { text-decoration: none; background: rgba(176, 48, 42, 0.06); }
   .didascalia { font-size: 17px; }
   .didascalia--libro, .didascalia--sostieni { margin-top: 0; }
   .foglio { padding: 44px 26px 34px; }
+  .voce { grid-template-columns: 1fr; }
+  .voce .quando { font-size: 13px; }
+  .didascalia--cv { order: -1; margin-top: 0; }
   .biglietto { padding: 22px 20px 20px 28px; }
   .scontrino .carta { padding: 36px 22px 40px; }
   .scontrino dl { grid-template-columns: 1fr; gap: 0; }

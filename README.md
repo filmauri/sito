@@ -10,6 +10,7 @@ Il sito personale di Filippo Mauri: una pagina sola, statica e senza cookie.
 - `assets/stile.css`: colori, misure e il carattere. I colori sono in cima al file, in `:root`.
 - `assets/font/`: Courier Prime (licenza OFL, vedi `OFL.txt`). Per passare al carattere Olivetti basta mettere qui i nuovi file e cambiare le due regole `@font-face` e `--macchina`.
 - `assets/fototessera.jpg`, `assets/muro.jpg`: la foto e la texture del muro.
+- `curriculum/index.html`: il curriculum, sullo stesso muro.
 - `404.html`: la pagina per gli indirizzi sbagliati.
 
 ## Da completare
@@ -24,7 +25,7 @@ Quando il dominio è comprato:
 
 1. Aggiungi un file `CNAME` con dentro solo `filippomauri.it`.
 2. Nel pannello DNS del registrar crea quattro record A per `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153; quattro record AAAA: 2606:50c0:8000::153, 2606:50c0:8001::153, 2606:50c0:8002::153, 2606:50c0:8003::153; e un CNAME per `www` verso `filmauri.github.io`.
-3. In `index.html`, `robots.txt` e `sitemap.xml` sostituisci `https://filmauri.github.io/sito/` con `https://filippomauri.it/`; in `404.html` togli `/sito` dai tre percorsi.
+3. In `index.html`, `curriculum/index.html`, `robots.txt` e `sitemap.xml` sostituisci `https://filmauri.github.io/sito/` con `https://filippomauri.it/`; in `404.html` togli `/sito` dai tre percorsi.
 4. In Settings → Pages scrivi `filippomauri.it` come dominio e, quando il certificato è pronto, attiva "Enforce HTTPS".
 
 ## Script
