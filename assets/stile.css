@@ -274,6 +274,7 @@ section[id] { scroll-margin-top: 24px; }
 }
 .biglietto .numero { font-size: 13px; }
 .biglietto p { margin: 0 0 6px; }
+.biglietto p a { text-decoration: underline; text-underline-offset: 3px; }
 .biglietto .validita { margin: 12px 0 0; font-size: 13px; letter-spacing: 0.04em; }
 
 /* ---------- sostieni: scontrino ---------- */
