@@ -4,14 +4,14 @@
   var avviso = document.querySelector('.avviso');
   document.querySelectorAll('[data-copia]').forEach(function (tasto) {
     var campo = document.getElementById(tasto.dataset.copia);
-    if (!campo || /in arrivo/i.test(campo.textContent)) return;
+    if (!campo) return;
+    var iban = tasto.dataset.copia === 'iban';
     tasto.hidden = false;
-    tasto.setAttribute('aria-label', 'Copia ' + tasto.dataset.copia);
     tasto.addEventListener('click', function () {
-      var testo = campo.textContent.replace(/\s+/g, tasto.dataset.copia === 'iban' ? '' : ' ').trim();
+      var testo = campo.textContent.replace(/\s+/g, iban ? '' : ' ').trim();
       navigator.clipboard.writeText(testo).then(function () {
-        tasto.textContent = 'copiato';
-        if (avviso) avviso.textContent = (tasto.dataset.copia === 'iban' ? 'IBAN' : 'Causale') + ' copiato.';
+        tasto.textContent = iban ? 'copiato' : 'copiata';
+        if (avviso) avviso.textContent = iban ? 'IBAN copiato.' : 'Causale copiata.';
         setTimeout(function () { tasto.textContent = 'copia'; if (avviso) avviso.textContent = ''; }, 2000);
       });
     });
