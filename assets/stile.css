@@ -149,6 +149,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--rosso); outline
   line-height: 1.35;
   text-wrap: balance;
 }
+.logo { display: block; width: fit-content; }
+.logo:hover { opacity: 0.75; }
 #t-pendolare + .sotto { margin-top: 10px; }
 .testo { padding-right: calc(var(--dx) + var(--vuoto)); }
 .testo p { text-wrap: pretty; }
