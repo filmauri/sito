@@ -39,6 +39,10 @@ Quando il dominio è comprato:
 
 `supporta/` rimanda subito alla sezione Sostieni: il QR per l'incontro punta a `/supporta`.
 
+## Link a pendolare
+
+I link alla home di Substack finiscono con `?no_cover=true`: senza, chi non è iscritto vede prima la pagina di iscrizione.
+
 ## Cache
 
 GitHub Pages fa tenere ai browser una copia dei file per circa 10 minuti. Quando cambia `stile.css` o `copia.js`, aggiorna il numero dopo `?v=` nei link di `index.html` e `404.html`, così i browser scaricano la versione nuova.
